@@ -21,7 +21,24 @@ export const metadata: Metadata = {
     title: "Pintu Kumar — Full Stack Developer",
     description:
       "Full Stack Developer | React · Next.js · Node.js · AWS | Open to Remote",
+    url: "https://pintukumar-developer.vercel.app",
+    siteName: "Pintu Kumar Portfolio",
     type: "website",
+    images: [
+      {
+        url: "https://pintukumar-developer.vercel.app/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Pintu Kumar — Full Stack Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Pintu Kumar — Full Stack Developer",
+    description:
+      "Full Stack Developer | React · Next.js · Node.js · AWS | Open to Remote",
+    images: ["https://pintukumar-developer.vercel.app/og-image.png"],
   },
 };
 
